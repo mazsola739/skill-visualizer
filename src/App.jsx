@@ -76,8 +76,9 @@ const App = () => {
   const [yourIndex, setYourIndex] = useState(0)
   // On phones the "Draw yours" tab shows either the editor or the map.
   const [yourPane, setYourPane] = useState('editor')
-  // Narrow screens read a one-sided map better, so "Branches on both sides" starts off there.
-  const [balanced, setBalanced] = useState(() => !window.matchMedia?.('(max-width: 759px)').matches)
+  // "Branches on both sides" starts on everywhere: on a phone the two-sided map is wider and
+  // shorter, so the Fit view shows it bigger than one long column.
+  const [balanced, setBalanced] = useState(true)
   const contactRef = useRef(null)
 
   const parsed = useMemo(() => parseSkillJson(text), [text])
