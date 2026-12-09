@@ -99,6 +99,10 @@ Every push to `master` is built and published to GitHub Pages by `.github/workfl
 One-time setup in the repository: **Settings → Pages → Source: GitHub Actions**. On the free plan GitHub Pages
 only works for public repositories, so the deploy step is skipped while the repository is private.
 
+## Support
+
+If this little tree of skills helps you, you can [sponsor me](https://mazsola739.github.io/mazsola739/support/) 🦄 (GitHub Sponsors).
+
 ## License
 
 [MIT](LICENSE)

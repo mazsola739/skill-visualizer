@@ -10,6 +10,7 @@ const DRAFT_KEY = 'skill-visualizer:draft'
 const REPO_URL = 'https://github.com/mazsola739/skill-visualizer'
 const ORIGINAL_URL = 'https://github.com/mazsola739/skill-visualizer/tree/35ba4b7'
 const PORTFOLIO_URL = 'https://mazsola739.github.io/mazsola739/'
+const SUPPORT_URL = 'https://mazsola739.github.io/mazsola739/support/'
 
 const TABS = [
   { id: 'about', label: 'About' },
@@ -202,6 +203,10 @@ const App = () => {
           ·{' '}
           <a href={REPO_URL} target="_blank" rel="noreferrer">
             GitHub
+          </a>{' '}
+          ·{' '}
+          <a href={SUPPORT_URL} target="_blank" rel="noreferrer">
+            Sponsor me
           </a>{' '}
           ·{' '}
           <button type="button" className="link" onClick={() => contactRef.current?.showModal()}>
